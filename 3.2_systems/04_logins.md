@@ -38,6 +38,6 @@ Repeated failed login attempts, Unknown Ip addresses, Unusual login times, Unaut
 ## Deliverables
 Include screenshots of:
 - authentication logs
-![utc.passwd](images/screenshot4)
+![utc.passwd](images/Screenshot4.png)
 - failed login search results
-![utc.passwd](images/screenshot5)
+![utc.passwd](images/Screenshot5.png)
