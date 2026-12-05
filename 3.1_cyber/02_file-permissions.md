@@ -52,7 +52,7 @@ Run:
 
 ### Screenshot
 
-![etc.passwd](/images/screenshot6.png)
+![etc.passwd](images/screenshot6.png)
 ### Questions
 
 1.  Who can access the file now?
