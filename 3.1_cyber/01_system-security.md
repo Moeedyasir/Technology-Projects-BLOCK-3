@@ -8,7 +8,7 @@ Run:
 
 ### Screenshot
 
-![/etc.passwd](images/screeshot1.png)
+![/etc.passwd](images/screenshot1.png)
 
 ### Questions
 
